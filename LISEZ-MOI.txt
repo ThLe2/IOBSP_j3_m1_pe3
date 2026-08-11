@@ -1,0 +1,28 @@
+Point d'étape 3 — Module 1 (J3, crédit à la consommation)
+=========================================================
+
+Activité 360Learning autonome, à placer entre deux capsules vidéo.
+
+  index.html        redirection (meta refresh + JS + bouton de secours)
+  j3_m1_pe3.html    le point d'étape
+
+PARAMÉTRAGE 360LEARNING — le point essentiel
+--------------------------------------------
+Cette activité DOIT être configurée en activité de DÉPÔT DE FICHIER.
+Le stagiaire télécharge un PDF nominatif et horodaté en fin de parcours, puis le
+dépose dans l'activité. Sans obligation de dépôt, le bouton « activité suivante »
+permet de sauter l'activité sans l'avoir faite.
+
+Le PDF est nommé : Point_etape_3_J3_M1_<NOM>_<Prénom>_<date>.pdf
+
+Intégration — pointer l'iframe sur le DOSSIER, jamais sur le fichier :
+
+  <iframe src="https://<compte>.github.io/<depot>/j3_m1_pe3/"
+          width="100%" height="1000" frameborder="0"
+          allowfullscreen allow="fullscreen"></iframe>
+
+Seuil de réussite : 70 %. En dessous, le stagiaire est invité à reprendre la
+capsule puis à refaire le point d'étape — et à déposer malgré tout son PDF, pour
+que le formateur voie où il accroche.
+
+TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A
